@@ -150,8 +150,8 @@
 <body>
 <main>
   <header>
-    <h1>🍚오점뭐?</h1>
-    <p>진짜 먹을게없다 먹을건 많은데 </p>
+    <h1>🍚사줄거야?</h1>
+    <p>사달라고 </p>
   </header>
 
   <div class="layout">
@@ -163,18 +163,18 @@
       </div>
       <button id="spin" type="button">돌리기!</button>
       <div class="result" id="result" aria-live="polite">
-        <small>눌러보쇼</small>
+        <small>눌러보세요</small>
       </div>
     </section>
 
     <section class="panel" aria-label="메뉴 관리">
       <h2>메뉴 목록 <span id="count"></span></h2>
       <form id="addForm">
-        <input type="text" id="menuInput" placeholder="메뉴 추가 (예: 이준섭)" maxlength="14" autocomplete="off" aria-label="추가할 메뉴">
+        <input type="text" id="menuInput" placeholder="인원 추가 (예: 이준섭은 제외)" maxlength="14" autocomplete="off" aria-label="추가할 메뉴">
         <button type="submit">추가</button>
       </form>
       <ul class="chips" id="chips"></ul>
-      <p class="empty" id="empty" hidden>메뉴가 없어요. 직접 추가하거나 아래에서 골라보세요.</p>
+      <p class="empty" id="empty" hidden>인원이 없어요. 직접 추가하거나 아래에서 골라보세요.</p>
 
       <div class="presets">
         <p>한 번에 바꾸기</p>
@@ -192,12 +192,9 @@
 <script>
 (function () {
   var PRESETS = {
-    '기본': ['김치찌개', '돈까스', '짜장면', '국밥', '제육볶음', '쌀국수', '햄버거', '초밥', '비빔밥', '칼국수'],
-    '한식': ['김치찌개', '된장찌개', '제육볶음', '비빔밥', '국밥', '냉면', '칼국수', '불고기', '순두부찌개', '부대찌개'],
-    '중식': ['짜장면', '짬뽕', '볶음밥', '탕수육', '마라탕', '마파두부', '잡채밥', '울면'],
-    '일식': ['초밥', '돈까스', '라멘', '우동', '규동', '카레', '소바', '텐동'],
-    '양식': ['파스타', '피자', '햄버거', '샌드위치', '스테이크', '리조또', '샐러드', '브리또'],
-    '분식': ['떡볶이', '김밥', '라면', '순대', '튀김', '쫄면', '만두', '주먹밥']
+    '배예진': ['배예진1', '배예진2', '배예진3', '배예진4', '배예진5', '배예진6', '배예진7', '배예진8', '배예진9', '배예진10'],
+    '권봉식': ['권봉식1', '권봉식2', '권봉식3', '권봉식4', '권봉식5', '권봉식6', '권봉식7', '권봉식8', '권봉식9', '권봉식10'],
+    '문정민': ['문정민1', '문정민2', '문정민3', '문정민4', '문정민5', '문정민6', '문정민7', '문정민8', '문정민9', '문정민10'],
   };
   var COLORS = ['#ffd166', '#ff9f68', '#f78fa7', '#c3aed6', '#8ecae6', '#95d5b2', '#ffe5a0', '#ffb4a2', '#b8c0ff', '#a8e6cf'];
   var KEY = 'lunch-roulette-menus';
@@ -237,7 +234,7 @@
       ctx.fillStyle = '#8a7a6a';
       ctx.font = '600 40px sans-serif';
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      ctx.fillText('메뉴를 추가해 주세요', c, c - 110);
+      ctx.fillText('인원을 추가해 주세요', c, c - 110);
       return;
     }
     var n = menus.length, seg = (Math.PI * 2) / n;
