@@ -197,7 +197,7 @@
     '문정민': ['문정민1', '문정민2', '문정민3', '문정민4', '문정민5', '문정민6', '문정민7', '문정민8', '문정민9', '문정민10'],
   };
   var COLORS = ['#ffd166', '#ff9f68', '#f78fa7', '#c3aed6', '#8ecae6', '#95d5b2', '#ffe5a0', '#ffb4a2', '#b8c0ff', '#a8e6cf'];
-  var KEY = 'lunch-roulette-menus';
+  var KEY = 'lunch-roulette-menus-v2';
 
   var canvas = document.getElementById('wheel');
   var ctx = canvas.getContext('2d');
@@ -210,7 +210,7 @@
   var historyEl = document.getElementById('history');
   var input = document.getElementById('menuInput');
 
-  var menus = load() || PRESETS['기본'].slice();
+  var menus = load() || PRESETS['배예진'].slice();
   var rotation = 0;
   var spinning = false;
   var recent = [];
